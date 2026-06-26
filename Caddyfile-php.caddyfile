@@ -1,0 +1,13 @@
+{
+	frankenphp {
+		num_threads 4
+	}
+}
+
+:9099 {
+	root * .
+
+	php {
+		env FOO hello
+	}
+}
